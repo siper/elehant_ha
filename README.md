@@ -66,25 +66,6 @@
 - **Батарея** (Elehant {type} {serial} Battery) — уровень заряда батареи в %
 - **Температура** (опционально) — температура устройства в °C
 
-### Статус устройства
-
-Датчик счётчика отображается как **unavailable**, если от устройства не поступали данные более 5 минут.
-
-## Отладка
-
-Для включения подробного журналирования добавьте в `configuration.yaml`:
-
-```yaml
-logger:
-  level: DEBUG
-  default: WARN
-  logs:
-    elehant_ha: DEBUG
-    homeassistant.components.bluetooth: DEBUG
-```
-
-Или используйте UI: **Settings** → **System** → **Logs** → установите уровень **DEBUG**
-
 ## Лицензия
 
 MIT License
