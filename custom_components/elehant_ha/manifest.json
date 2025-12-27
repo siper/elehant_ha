@@ -1,0 +1,13 @@
+{
+  "domain": "elehant_ha",
+  "name": "Elehant HA",
+  "version": "1.0.0",
+  "documentation": "https://github.com/siper/elehant_ha",
+  "requirements": [],
+  "codeowners": [
+    "@siper"
+  ],
+  "dependencies": ["bluetooth"],
+  "iot_class": "local_push",
+  "config_flow": true
+}

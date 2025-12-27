@@ -1,0 +1,27 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Elehant HA",
+        "description": "Настройте мониторинг рекламных пакетов Bluetooth Elehant HA"
+      }
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Настройки Elehant HA"
+      }
+    }
+  },
+  "entity": {
+    "sensor": {
+      "battery": {
+        "name": "Батарея"
+      },
+      "temperature": {
+        "name": "Температура"
+      }
+    }
+  }
+}

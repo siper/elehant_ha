@@ -1,0 +1,27 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Elehant HA",
+        "description": "Configure Elehant HA Bluetooth advertisement monitoring"
+      }
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Elehant HA Options"
+      }
+    }
+  },
+  "entity": {
+    "sensor": {
+      "battery": {
+        "name": "Battery"
+      },
+      "temperature": {
+        "name": "Temperature"
+      }
+    }
+  }
+}
